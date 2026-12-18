@@ -1,0 +1,6 @@
+{
+  "name": "Bless.tree — Before Starfall (1.20.1 Forge)",
+  "description": "Портал сервера Bless.tree и модпака Before Starfall на Minecraft 1.20.1 Forge: адреса подключения, каталог из 130 модов, журнал обновлений и Diff-генератор.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
