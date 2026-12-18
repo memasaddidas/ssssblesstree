@@ -7,6 +7,7 @@ export const SERVER_INFO = {
   loader: 'Forge',
   packVersion: 'v1.4.0',
   logoPath: './assets/aistudio/image__1__60aeb05a.png',
+  packLogoPath: './assets/aistudio/image_b2925744.png',
   pineconeUrl: 'https://elyprismlauncher.github.io',
   modpackDriveUrl: 'https://drive.google.com/drive/folders/1Jwv1EN70CXqRQpdTzdepMa6hi6TME1FO?usp=sharing',
   endpoints: [

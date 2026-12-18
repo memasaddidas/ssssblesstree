@@ -49,13 +49,13 @@ export const OverviewHub: React.FC<OverviewHubProps> = ({
 
   return (
     <div className="space-y-6">
-      {/* Hero Banner Framed Around Bless.tree Logo */}
+      {/* Hero Banner Framed Around Before Starfall Modpack Logo */}
       <section className="rounded-2xl bg-[#0D1324] border border-blue-900/60 p-5 sm:p-7 flex flex-col lg:flex-row items-center gap-6 lg:gap-8 shadow-xl shadow-blue-950/20">
-        {/* Square CRT Logo Showcase */}
-        <div className="relative w-36 h-36 sm:w-44 sm:h-44 shrink-0 rounded-2xl overflow-hidden border-2 border-blue-500/60 bg-[#060913] shadow-lg shadow-blue-600/20">
+        {/* Before Starfall Pixel Planet Logo */}
+        <div className="relative w-36 h-36 sm:w-44 sm:h-44 shrink-0 rounded-2xl overflow-hidden border-2 border-cyan-400/60 bg-[#03071E] shadow-lg shadow-cyan-500/20">
           <img
-            src={SERVER_INFO.logoPath}
-            alt="Логотип Bless.tree"
+            src={SERVER_INFO.packLogoPath}
+            alt="Логотип сборки Before Starfall"
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover"
           />
@@ -64,6 +64,12 @@ export const OverviewHub: React.FC<OverviewHubProps> = ({
         {/* Center Info + Quick Actions */}
         <div className="flex-1 min-w-0 text-center lg:text-left">
           <div className="inline-flex items-center gap-2 text-xs font-mono text-cyan-400 mb-2">
+            <img
+              src={SERVER_INFO.logoPath}
+              alt="Bless.tree"
+              referrerPolicy="no-referrer"
+              className="w-4 h-4 rounded object-cover border border-blue-500/50"
+            />
             <span>{SERVER_INFO.projectName}</span>
             <span className="text-slate-600" aria-hidden="true">·</span>
             <span>Minecraft {SERVER_INFO.mcVersion} {SERVER_INFO.loader}</span>
@@ -203,9 +209,12 @@ export const OverviewHub: React.FC<OverviewHubProps> = ({
             <article className="rounded-xl bg-[#0D1324] border border-blue-950 hover:border-blue-700/60 p-4 flex flex-col justify-between gap-4 transition-colors">
               <div>
                 <div className="flex items-center justify-between mb-2.5">
-                  <span className="w-8 h-8 rounded-lg bg-[#1E5BFF]/20 text-cyan-400 flex items-center justify-center">
-                    <Package className="w-4 h-4" />
-                  </span>
+                  <img
+                    src={SERVER_INFO.packLogoPath}
+                    alt="Before Starfall"
+                    referrerPolicy="no-referrer"
+                    className="w-8 h-8 rounded-lg object-cover border border-cyan-400/50"
+                  />
                   <span className="font-mono text-xs text-slate-500 tabular-nums">02</span>
                 </div>
                 <h3 className="font-semibold text-sm text-white mb-1.5">

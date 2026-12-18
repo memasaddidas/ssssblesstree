@@ -280,7 +280,12 @@ export const TopCommandBar: React.FC<TopCommandBarProps> = ({
                 className="w-full text-left p-4 rounded-xl bg-[#1E5BFF]/15 border border-blue-500/60 hover:border-cyan-400 transition-colors flex items-center justify-between gap-4"
               >
                 <div className="flex items-center gap-3">
-                  <Download className="w-5 h-5 text-cyan-400 shrink-0" />
+                  <img
+                    src={SERVER_INFO.packLogoPath}
+                    alt="Before Starfall"
+                    referrerPolicy="no-referrer"
+                    className="w-9 h-9 rounded-lg object-cover border border-cyan-400/50 shrink-0"
+                  />
                   <div>
                     <div className="font-semibold text-sm text-white">
                       Скачать сборку {SERVER_INFO.packName} целиком
