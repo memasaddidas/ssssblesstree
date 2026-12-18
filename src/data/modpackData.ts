@@ -190,42 +190,7 @@ export const MODS_CATALOG: ModEntry[] = RAW_MODS.map((mod, idx) => ({
 }));
 
 export const INITIAL_CHANGELOG: ChangelogRelease[] = [
-  {
-    id: 'rel-140',
-    version: 'v1.4.0',
-    date: '2026-12-18',
-    title: 'Релиз Before Starfall для сервера Bless.tree (130 модов)',
-    added: [
-      'Ad Astra + Extra Additions + Rocketed + Giselle Addon — полная космическая ветка',
-      'Mekanism + Generators + Tools + XNet + Flux Networks — индустриальная энергетика',
-      'Terralith + YUNG’s Better Dungeons / Strongholds / Fortresses — обновлённый мир',
-      "Farmer's Delight + аддоны + Serene Seasons — кулинария и смена сезонов",
-    ],
-    removed: [],
-    modified: [
-      'Настроены три адреса подключения: Москва (canfihasta.joinserver.xyz), Anycast (carcresolen.imba.land) и Европа (s32.joinserver.xyz:25799)',
-      'Собран оптимизированный рендер-стек: Embeddium + Oculus + EntityCulling + ModernFix',
-    ],
-  },
-  {
-    id: 'rel-130',
-    version: 'v1.3.0',
-    date: '2026-12-05',
-    title: 'Баланс хранения и обновление анимаций персонажа',
-    added: [
-      'Refined Storage + Addons + Storage Drawers + Iron Chests: Restocked',
-      'Cinematic Interactions + Punchy Moves + Sound Physics Remastered',
-    ],
-    removed: [
-      {
-        name: 'Performant',
-        reason: 'Конфликтовал с ИИ новых существ из Alex’s Mobs; заменён на AI-Improvements',
-      },
-    ],
-    modified: [
-      'Lootr включён во всех данжах YUNG — у каждого игрока собственный лут в сундуках',
-    ],
-  },
+  
 ];
 
 export const SAMPLE_DIFF_PREV = `Ad Astra
